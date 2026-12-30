@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img"><title>Retro-NAV: modern tools for Dynamics NAV and C/AL</title>
+<rect width="1280" height="360" rx="20" fill="#16264A"/>
+<g transform="translate(184 0)">
+<g transform="translate(36 52) scale(.5)"><path fill="#FFF4DC" d="M88 88h68v336H88zM356 88h68v336h-68z"/><path fill="#F2503B" d="M156 88L304 222L208 290z"/><path fill="#FFF4DC" d="M356 424L208 290L304 222z"/></g>
+<g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" fill="#FFF4DC"><text x="300" y="186" font-size="84" font-weight="700" letter-spacing="-2">Retro-NAV</text><text x="304" y="240" font-size="28" opacity=".8">Modern tools for Dynamics NAV and C/AL</text></g>
+</g>
+</svg>
